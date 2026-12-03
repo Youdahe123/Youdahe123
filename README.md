@@ -1,6 +1,6 @@
-Hi, I’m Youdahe Asfaw. This is my GitHub, where you’ll find projects I’ve worked on
+Hi, I’m Youdahe Asfaw. This is my GitHub, where you’ll find projects I’ve worked on.
 
-A few of the ones I’m most excited about are youdaheDB, Finch, and fill.ai
+A few of the ones I’m most excited about are youdaheDB, Finch, and fill.ai.
 
 youdaheDB is a horizontally scalable database inspired by CockroachDB and Postgres. I started it in Rust from first principles, and it grew into a project where I’ve explored system design and written articles along the way. It has 40 GitHub stars and counting, and I’m currently looking for users to demo it.
 
@@ -11,3 +11,5 @@ fill.ai is one of my favorite research projects. I worked under Professor Guaria
 I’ve also been a software engineering intern at Medtronic, Medica, Liberty Mutual, and NMDP, and I’ll be joining Datadog as a software engineer this summer. My internship work has spanned AI agent evals, distributed systems, middleware modernization, genetic sequencing, and surgical telemetry software.
 
 I’m interested in startups, enterprise and high-velocity tech companies, and research. If any of this interests you, check out the website on my profile to learn more and read some of my articles. Feel free to reach out. I’m always up for a chat!
+
+P.S. Yes, that’s David Malan in my profile picture, the guy from CS50 :)
