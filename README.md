@@ -6,7 +6,7 @@ youdaheDB is a horizontally scalable database inspired by CockroachDB and Postgr
 
 Finch is an evolutionary search project focused on building self-mutating AI agents that resist overfitting. It uses the DGM to evolve agents in a separate sandbox while they run in production. I originally built it for a startup teaching kids to code, then found applications for other startups and was flown out to help build it for them. I’m now working on it independently and hope to publish research on it.
 
-Phil.ai is one of my favorite research projects. I worked under Professor Guarianex Saliva and Professor Flint Million at Minnesota State University on a partnership with Gustavus Adolphus College. We built an in-house multimodal voice application to help blind people fill out PDF forms using image scanning and a web extension. I was asked to present my findings at Johns Hopkins, UChicago, the University of Minnesota, and the Minnesota State Capitol.
+fill.ai is one of my favorite research projects. I worked under Professor Guarianex Saliva and Professor Flint Million at Minnesota State University on a partnership with Gustavus Adolphus College. We built an in-house multimodal voice application to help blind people fill out PDF forms using image scanning and a web extension. I was asked to present my findings at Johns Hopkins, UChicago, the University of Minnesota, and the Minnesota State Capitol.
 
 I’ve also been a software engineering intern at Medtronic, Medica, Liberty Mutual, and NMDP, and I’ll be joining Datadog as a software engineer this summer. My internship work has spanned AI agent evals, distributed systems, middleware modernization, genetic sequencing, and surgical telemetry software.
 
