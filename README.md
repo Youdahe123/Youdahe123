@@ -2,7 +2,7 @@ Hi, I’m Youdahe Asfaw. This is my GitHub, where you’ll find projects I’ve 
 
 A few of the ones I’m most excited about are youdaheDB, Finch, and fill.ai.
 
-youdaheDB is a horizontally scalable database inspired by CockroachDB and Postgres. I started it in Rust from first principles, and it grew into a project where I’ve explored system design and written articles along the way. It has 40 GitHub stars and counting, and I’m currently looking for users to demo it.
+youdaheDB is a horizontally scalable database inspired by CockroachDB and Postgres. I started it in Rust from first principles, and it grew into a project where I’ve explored system design and written articles along the way. It has 53 GitHub stars and counting
 
 Finch is an evolutionary search project focused on building self-mutating AI agents that resist overfitting. It uses the DGM to evolve agents in a separate sandbox while they run in production. I originally built it for a startup teaching kids to code, then found applications for other startups and was flown out to help build it for them. I’m now working on it independently and hope to publish research on it.
 
